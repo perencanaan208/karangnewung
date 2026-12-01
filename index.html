@@ -9,5 +9,15 @@
 <body>
 <!-- Ganti dengan URL Web App Apps Script (berakhiran /exec) -->
 <iframe src="https://script.google.com/macros/s/AKfycbz1Uk5VKuHWYU9_pcwFWm5W1_zydlsbiWFPdvhB91IJVsDyUuXCeTCjC9WNd2RZpUxr3Q/exec" title="Aplikasi Kebayanan KARANG Maju" allow="clipboard-write"></iframe>
+<script>
+// Menyimpan sesi login sementara (per tab) agar tidak hilang saat refresh; hilang otomatis saat tab ditutup.
+addEventListener("message",function(e){
+  var h="";try{h=new URL(e.origin).hostname}catch(x){}
+  if(!/(^|\.)(googleusercontent|google)\.com$/.test(h))return;
+  var d=e.data||{},K="kmj_tok";
+  if(d.kmj==="set"){try{d.t?sessionStorage.setItem(K,d.t):sessionStorage.removeItem(K)}catch(x){}}
+  if(d.kmj==="get"){var t="";try{t=sessionStorage.getItem(K)||""}catch(x){}e.source.postMessage({kmj:"tok",t:t},e.origin)}
+});
+</script>
 </body>
 </html>
