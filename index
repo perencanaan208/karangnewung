@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aplikasi Kebayanan KARANG Maju</title>
+<style>html,body{margin:0;height:100%;background:#ecfdf5}iframe{border:0;width:100%;height:100%;display:block}</style>
+</head>
+<body>
+<!-- Ganti dengan URL Web App Apps Script (berakhiran /exec) -->
+<iframe src="https://script.google.com/macros/s/AKfycbz1Uk5VKuHWYU9_pcwFWm5W1_zydlsbiWFPdvhB91IJVsDyUuXCeTCjC9WNd2RZpUxr3Q/exec" title="Aplikasi Kebayanan KARANG Maju" allow="clipboard-write"></iframe>
+</body>
+</html>
